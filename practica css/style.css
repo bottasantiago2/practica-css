@@ -1,0 +1,30 @@
+.titulo{
+    color: red;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 50px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-decoration: underline;
+}
+
+.p1{
+ color: rgb(151, 82, 36);
+ font-size: 40px;
+ font-family: 'Times New Roman', Times, serif;
+}
+
+.p2{
+ color: rgb(54, 163, 127);
+ font-size: 35px;
+ font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.p3{
+ color: yellowgreen;
+ font-size: 15px;
+ font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS';
+}
+body{
+ background-image: linear-gradient(rgba(0,0,0, .5)50%, rgba(0, 0, 0, .5) 100%), url(lago-bled-eslovenia.webp);
+}
